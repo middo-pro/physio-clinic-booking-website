@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/> 
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Physio & Rehab Clinic</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+
+</head>
+
+<body class="text-gray-900 relative">
+
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+  <div class="blob blob3"></div>
+
+  <!-- Navbar -->
+  <nav class="bg-white/80 backdrop-blur-lg shadow-lg py-4 sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-4">
+      <h1 class="text-2xl font-bold text-blue-700">ALPHA </h1>
+
+      <div class="space-x-6">
+        <a href="#doctors" class="hover:text-blue-600 font-medium transition">Doctors</a>
+        <a href="#booking" class="hover:text-blue-600 font-medium transition">Book Session</a>
+        <a href="#contact" class="hover:text-blue-600 font-medium transition">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="text-center py-20 relative ">
+    <h2 class="text-5xl font-extrabold text-white mb-4 fade-in">Your Health, Our Mission</h2>
+    <p class="text-lg text-white max-w-3xl mx-auto mb-12 fade-in">physiotherapy and rehabilitation servieces</p>
+
+    <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-10 fade-in">
+      <!-- Dr. Mohamed Behery -->
+      <div class="bg-white/90 rounded-2xl shadow-2xl p-6 hover:shadow-3xl hover-scale transition">
+        <h3 class="text-2xl font-bold text-blue-700 mb-2">Dr. Mohamed Behery</h3>
+        <p class="text-gray-700 font-medium">Physiotherapist</p>
+        <p class="text-gray-600 mt-2">Expert in physical therapy, sports injuries, and muscle rehabilitation.</p>
+        <a href="https://wa.me/201121214614?text=Hello,%20I%20want%20to%20book%20a%20session%20with%20Dr.%20Mostafa%20(Physio)." 
+           target="_blank" 
+           class="bg-green-500 text-white px-5 py-2 rounded-lg hover:bg-green-600 hover-bounce inline-block mt-4">
+           Book Now
+        </a>
+      </div>
+
+      <!-- Dr. Arwa-->
+      <div class="bg-white/90 rounded-2xl shadow-2xl p-6 hover:shadow-3xl hover-scale transition">
+        <h3 class="text-2xl font-bold text-indigo-700 mb-2">Dr. Arwa</h3>
+        <p class="text-gray-700 font-medium">Rehabilitation Specialist</p>
+        <p class="text-gray-600 mt-2">Expert in advanced rehab programs, post-surgery recovery, and neurological therapy.</p>
+        <a href="https://wa.me/201004744949?text=Hello,%20I%20want%20to%20book%20a%20session%20with%20Dr.%20Mahmoud%20Zanaty%20(Rehab)." 
+           target="_blank" 
+           class="bg-green-500 text-white px-5 py-2 rounded-lg hover:bg-green-600 hover-bounce inline-block mt-4">
+           Book Now
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Doctors Section -->
+  <section id="doctors" class="py-16 max-w-7xl mx-auto px-4">
+    <h2 class="text-4xl font-bold text-center mb-12 fade-in">Meet Our Doctors</h2>
+    <div class="grid md:grid-cols-2 gap-10">
+      <div class="bg-white/90 shadow-2xl rounded-2xl p-6 hover:shadow-3xl hover-scale transition fade-in">
+        <h3 class="text-2xl font-semibold text-blue-700 mb-1">Dr. Mohamed Behery</h3>
+        <p class="text-gray-600 mb-4">Physiotherapist</p>
+        <a href="https://wa.me/201121214614?text=Hello,%20I%20want%20to%20book%20a%20session%20with%20Dr.%20Mostafa%20(Physio)." 
+           target="_blank" 
+           class="bg-green-500 text-white px-5 py-2 rounded-lg hover:bg-green-600 hover-bounce inline-block">
+           Book Now
+
+
+        </a>
+      </div>
+      <div class="bg-white/90 shadow-2xl rounded-2xl p-6 hover:shadow-3xl hover-scale transition fade-in">
+        <h3 class="text-2xl font-semibold text-indigo-700 mb-1">Dr. Arwa</h3>
+        <p class="text-gray-600 mb-4">Rehabilitation Specialist</p>
+        <a href="https://wa.me/201004744949?text=Hello,%20I%20want%20to%20book%20a%20session%20with%20Dr.%20Mahmoud%20Zanaty%20(Rehab)." 
+           target="_blank" 
+           class="bg-green-500 text-white px-5 py-2 rounded-lg hover:bg-green-600 hover-bounce inline-block">
+           Book Now
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Form -->
+  <section id="booking" class="bg-gradient-to-b from-green-50 to-white py-20">
+    <div class="max-w-3xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-8 fade-in">Fill Your Details</h2>
+      <form id="whatsappForm" class="grid gap-4 bg-white/90 p-6 rounded-2xl shadow-md fade-in">
+        <label class="font-semibold">Select Doctor</label>
+        <select id="doctor" class="border rounded-lg p-3 w-full">
+          <option value="Dr. Mohamed Behery">Dr. Mohamed Behery (Physio)</option>
+          <option value="Dr. Arwa">Dr. Arwa (Rehab)</option>
+        </select>
+
+        <input type="text" id="name" placeholder="Full Name" class="border rounded-lg p-3 w-full" required>
+        <input type="email" id="email" placeholder="Email" class="border rounded-lg p-3 w-full" required>
+        <input type="tel" id="phone" placeholder="Phone Number" class="border rounded-lg p-3 w-full" required>
+        <input type="date" id="date" class="border rounded-lg p-3 w-full" required>
+        <textarea id="notes" placeholder="Notes (optional)" class="border rounded-lg p-3 w-full"></textarea>
+
+        <button type="submit" class="bg-green-500 text-white px-5 py-3 rounded-lg hover:bg-green-600 hover-bounce">Book Now</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-16 text-center bg-gradient-to-b from-blue-50 to-white">
+    <h2 class="text-3xl font-bold mb-6 fade-in">Contact Us</h2>
+    <p class="text-gray-600 mb-4">📍 Cairo, Egypt</p>
+    <p class="text-gray-600 mb-4">📞 01552306541</p>
+    <div class="space-x-6 fade-in">
+      <a href="#" class="text-blue-600 hover:underline">Facebook</a>
+      <a href="#" class="text-blue-600 hover:underline">Instagram</a>
+      <a href="https://wa.me/201129000974" target="_blank" class="text-green-600 hover:underline">WhatsApp</a>
+    </div>
+  </section>
+
+  <footer class="text-center py-6 bg-gray-800 text-white">
+    <p>© 2025 Physio & Rehab Clinic — All Rights Reserved</p>
+  </footer>
+
+  
+</body>
+</html>
